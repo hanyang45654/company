@@ -1,0 +1,45 @@
+# 数据库文件
+*.db
+*.dbf
+
+# 日志
+logs/
+server_err.txt
+server_out.txt
+
+# 环境变量 / 密钥
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Claude
+.claude/
+
+# 文档 / 数据文件
+*.pdf
+*.docx
+*.xlsx
+*.jpg
+*.jpeg
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
